@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>知识远征 · 星书学院</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="academy.css">
+</head>
+<body>
+<main>
+<header>
+ <button class="brand" onclick="home()"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#e09144" d="M1 8h30v18H20v2h-8v-2H1Z"/><path fill="#ffe6a2" d="M3 5h8v2h3v2h1v16h-2v-2H9v-1H3Zm26 0h-8v2h-3v2h-1v16h2v-2h4v-1h6Z"/><path fill="#81472a" d="M5 11h6v2H5zm0 5h6v2H5z"/><path fill="#27a99b" d="M22 8h2v4h3v2h-3v5h-2v-5h-3v-2h3Z"/></svg>知识远征</button>
+ <div class="tools">
+ <button onclick="handbook()" class="helpBtn" aria-label="玩法指南">?</button>
+ <button id="music" onclick="score.toggle()">音乐 开</button>
+ <button id="sound" onclick="settings('sound')">音效 开</button>
+ <button id="motion" onclick="settings('motion')">动效 强</button>
+ <button id="gear" onclick="displaySettings()" aria-label="声音与阅读设置" title="声音与阅读设置"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h3m5 0h10M3 12h11m5 0h2M3 18h5m5 0h8"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="10.5" cy="18" r="2.5"/></svg></button>
+ <button onclick="library()">我的题库</button>
+ </div>
+</header>
+<div id="error" role="alert"></div>
+<div id="screen"></div>
+<div id="notice" role="status"></div>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<script src="assets/jszip.min.js"></script>
+<script src="assets/pdf.js"></script>
+<script src="bank.js"></script>
+<script src="school.js"></script>
+<script src="knowledge.js"></script>
+<script src="settings.js"></script>
+<script src="arena.js"></script>
+<script src="repair.js"></script>
+<script src="smart.js"></script>
+<script src="import.js"></script>
+<script src="journey.js"></script>
+<script src="learning.js"></script>
+<script src="archive.js"></script>
+<script src="organize.js"></script>
+<script src="partner.js"></script>
+<script src="combat.js"></script>
+<script src="interface.js"></script>
+<script src="journal.js"></script>
+<script src="data.js"></script>
+<script src="camp.js"></script>
+<script src="garden-art.js"></script>
+<script src="garden.js"></script>
+<script src="echo-deck.js"></script>
+<script src="echo.js"></script>
+<script src="map.js"></script>
+<script src="tower.js"></script>
+<script src="tasks.js"></script>
+<script src="practice.js"></script>
+<script src="plan.js"></script>
+<script src="showcase.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+知识远征 2.0　｜　创作与来源
+
+游戏与界面
+游戏使用 HTML、CSS、JavaScript、Canvas、Web Audio 与本地浏览器存储。可直接阅读根目录源码。脚本、玩法设计、文案、题目和自动化测试采用 AI 辅助开发。没有使用付费 AI 请求完成软件验收。
+
+美术
+本项目使用自有设定的像素学徒、团子、魔物和学院，基础场景及角色插图由生成式 AI 辅助创作。assets 内 dawn 为首页及通关晨光，fields、hero、cast、companions 为战斗图集，camp、world、continent、island、tower、reading 用于地图及场景。2.0 新增 courtyard、classroom、pupils、tuanzi。枝干、树冠、果实、流光、楼梯、地标路线与战斗粒子由代码实时绘制。生成图并非逐像素人工手绘。
+
+音乐
+18 首本地 OGG 为本项目编写的程序合成配乐。曲名顺序与 arena.js 一致。zone0 至 zone5 为六区域，6 为地图，7 为营地，8 为结局，9 为五王塔，10 与 11 为胜负，12 为无尽之塔，13 为首页，14 为书房，15 至 17 分别为《枝间星河》《粉笔圆舞》《回声交锋》。战斗音效通过 Web Audio 在浏览器合成。
+
+教育内容
+回声教室由 24 个虚构情境组成。定义参照 OpenStax Psychology 2e 第 6.3 节 Operant Conditioning。
+https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning
+正与负表示加入或移除刺激，强化与惩罚按目标行为后续频率上升或下降区分。题意和答案已按这两个维度做逻辑核对，仍需教师独立审校。内容是概念辨析练习，不能直接当作课堂管理建议。推荐配额、掌握等级和复习间隔为本作品的设计规则，尚无真人效果结论。
+
+第三方组件
+JSZip 用于读取 Office 文档，PDF.js 及 CMap 用于读取 PDF 文字。许可原文见 assets/jszip-LICENSE.txt、pdfjs-dist-LICENSE.txt、cmaps-LICENSE.txt。无需安装字体或连接第三方资源。
+https://stuk.github.io/jszip/
+https://mozilla.github.io/pdf.js/
+
+可选联网服务
+DeepSeek 接口参考 https://api-docs.deepseek.com/zh-cn/ 。当前代码使用 deepseek-flash。软件验收使用模拟回复与断网测试。费率、可用性和账户权限取决于服务方。发送内容、核对生成题由使用者决定。
